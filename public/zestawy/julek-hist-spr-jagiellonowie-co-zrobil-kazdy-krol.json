@@ -85,6 +85,78 @@
     "statuty piotrkowskie": "Przywileje dla szlachty z 1496 roku, uchwalone za Jana Olbrachta: ograniczały mieszczan i chłopów.",
     "unia mielnicka": "Umowa z 1501 roku, zawarta przy wyborze Aleksandra, o połączeniu Polski i Litwy w jedno państwo; nie weszła w życie."
   },
+  "teksty": [
+    {
+      "tytul": "Ojciec i jego synowie",
+      "akapity": [
+        "Kazimierz Jagiellończyk był synem Władysława Jagiełły. Miał kilku synów i każdy z nich ma na sprawdzianie swoją jedną, najważniejszą sprawę. Dlatego uczymy się ich jak rodziny: najpierw ojciec, potem synowie po kolei.",
+        "Kolejność jest prosta. Najstarszy Władysław poszedł do Czech i na Węgry. W Polsce rządzili po ojcu trzej bracia, jeden po drugim: Jan Olbracht, potem Aleksander, a na końcu najmłodszy Zygmunt Stary.",
+        "Podpowiedź do kolejności w Polsce: O, A, Z — Olbracht, Aleksander, Zygmunt."
+      ],
+      "zapamietaj": "Kazimierz (ojciec) → Władysław (Czechy, Węgry) → w Polsce: Olbracht, Aleksander, Zygmunt Stary."
+    },
+    {
+      "tytul": "Kazimierz IV Jagiellończyk",
+      "lata": "król Polski 1447–1492",
+      "akapity": [
+        "Kazimierz Jagiellończyk rządził Polską w drugiej połowie XV wieku. Najważniejsza sprawa jego rządów to wojna z Krzyżakami. Trwała trzynaście lat, dlatego nazywamy ją wojną trzynastoletnią (1454–1466).",
+        "Polska tę wojnę wygrała. W 1466 roku podpisano drugi pokój toruński. Polska odzyskała wtedy Pomorze Gdańskie i ziemię chełmińską, a do tego dostała Warmię. Dzięki Pomorzu Gdańskiemu Polska znowu miała dostęp do morza i port w Gdańsku.",
+        "Jego synowie zasiedli na tronach Polski, Czech i Węgier. Dlatego o Kazimierzu mówi się czasem „ojciec królów”."
+      ],
+      "zapamietaj": "Kazimierz Jagiellończyk = wojna trzynastoletnia, II pokój toruński 1466, Pomorze Gdańskie wraca do Polski."
+    },
+    {
+      "tytul": "Władysław II Jagiellończyk",
+      "lata": "król Czech i Węgier",
+      "akapity": [
+        "Władysław był najstarszym synem Kazimierza. Nie został królem Polski. Czesi wybrali go na swojego króla, a później został także królem Węgier.",
+        "Na sprawdzianie łatwo go pomylić z Władysławem Jagiełłą, czyli dziadkiem. Jagiełło to Grunwald. Władysław, syn Kazimierza, to Czechy i Węgry."
+      ],
+      "zapamietaj": "Władysław = najstarszy syn, król Czech i Węgier, w Polsce nie rządził."
+    },
+    {
+      "tytul": "Jan I Olbracht",
+      "lata": "król Polski 1492–1501",
+      "akapity": [
+        "Jan Olbracht został królem Polski po śmierci ojca. Chciał wyruszyć na wojnę z Mołdawią. Do wojny potrzebował szlachty, a szlachta za udział w wyprawie zażądała nowych przywilejów.",
+        "W 1496 roku na sejmie w Piotrkowie uchwalono statuty piotrkowskie. Były korzystne dla szlachty: mieszczanie nie mogli kupować ziemi, a ze wsi do miasta mógł odejść tylko jeden chłop w roku.",
+        "Wyprawa na Mołdawię w 1497 roku skończyła się klęską. Zginęło wielu rycerzy, stąd powiedzenie: „Za króla Olbrachta wyginęła szlachta”."
+      ],
+      "zapamietaj": "Jan Olbracht = statuty piotrkowskie (1496) i przegrana wyprawa na Mołdawię."
+    },
+    {
+      "tytul": "Aleksander Jagiellończyk",
+      "lata": "król Polski 1501–1506",
+      "akapity": [
+        "Aleksander był najpierw wielkim księciem litewskim. Gdy w 1501 roku zmarł Jan Olbracht, szlachta wybrała Aleksandra na króla Polski.",
+        "Przy tym wyborze zawarto unię mielnicką. Miała ona połączyć Polskę i Litwę w jedno państwo ze wspólnym królem. Aleksander jednak jej nie zatwierdził, więc unia nie weszła w życie.",
+        "Za jego rządów, w 1505 roku w Radomiu, sejm uchwalił konstytucję Nihil novi, czyli „nic nowego”. Od tej pory król nie mógł wprowadzić nowego prawa bez zgody senatu i posłów."
+      ],
+      "zapamietaj": "Aleksander = unia mielnicka (1501) i Nihil novi (1505)."
+    },
+    {
+      "tytul": "Zygmunt I Stary",
+      "lata": "król Polski 1506–1548",
+      "akapity": [
+        "Zygmunt był najmłodszym synem Kazimierza i rządził Polską po bracie Aleksandrze przez ponad czterdzieści lat. Dzięki dyplomacji przyłączył do Polski Mazowsze.",
+        "Krzyżacy nie pogodzili się z utratą Pomorza. Po ostatniej wojnie z Polską (1519–1521) wielki mistrz Albrecht Hohenzollern zmienił wiarę na luterańską i zamienił państwo zakonne w świeckie Prusy Książęce ze stolicą w Królewcu. W 1525 roku na rynku w Krakowie złożył Zygmuntowi hołd lenny, czyli hołd pruski. Albrecht został lennikiem króla Polski, a zakon krzyżacki zniknął z Prus.",
+        "Za Zygmunta była też wojna z Moskwą. W 1514 roku wojsko polsko-litewskie wygrało bitwę pod Orszą.",
+        "Zygmunt i jego żona, Włoszka Bona Sforza, sprowadzili do Polski renesans. Przebudowano Wawel i zbudowano kaplicę Zygmuntowską."
+      ],
+      "zapamietaj": "Zygmunt Stary = hołd pruski 1525, Orsza 1514, Mazowsze, renesansowy Wawel z Boną."
+    },
+    {
+      "tytul": "Kto co zrobił — sprawdź się",
+      "akapity": [
+        "Zasłoń prawą stronę i powiedz na głos, co zrobił każdy król.",
+        "Kazimierz Jagiellończyk — wojna trzynastoletnia, Pomorze Gdańskie wraca do Polski (1466).",
+        "Władysław II Jagiellończyk — król Czech i Węgier.",
+        "Jan I Olbracht — statuty piotrkowskie (1496), klęska w Mołdawii.",
+        "Aleksander Jagiellończyk — unia mielnicka (1501), Nihil novi (1505).",
+        "Zygmunt I Stary — hołd pruski (1525), Orsza (1514), Mazowsze, renesans."
+      ]
+    }
+  ],
   "bloki": [
     {
       "id": "pojecia",

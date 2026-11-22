@@ -364,7 +364,7 @@ function importujProfil(profil, { bezNagran, naSucho }) {
       kolor: stary?.kolor || KOLORY[i % KOLORY.length],
       ocena: true,
       nagrania: nagrania.length ? nagrania : undefined,
-      sciaga: L.sciaga, definicje: L.definicje,
+      sciaga: L.sciaga, definicje: L.definicje, teksty: L.teksty,
       bloki,
     };
     fs.writeFileSync(sciezkaZestawu, JSON.stringify(zestaw, null, 2) + '\n');
