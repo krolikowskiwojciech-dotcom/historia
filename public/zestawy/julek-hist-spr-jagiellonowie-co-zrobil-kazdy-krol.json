@@ -73,17 +73,11 @@
     "Pary do zapamiętania: Kazimierz Jagiellończyk — Pomorze Gdańskie; Władysław — Czechy i Węgry; Jan Olbracht — statuty piotrkowskie; Aleksander — unia mielnicka i Nihil novi; Zygmunt Stary — hołd pruski."
   ],
   "definicje": {
-    "Kazimierz Jagiellończyk": "Król Polski w drugiej połowie XV wieku, syn Władysława Jagiełły; jego synowie zasiedli na tronach Polski, Czech i Węgier.",
-    "Jan Olbracht": "Syn Kazimierza Jagiellończyka, król Polski po ojcu; za jego rządów w 1493 roku zebrał się sejm walny.",
-    "Aleksander Jagiellończyk": "Syn Kazimierza, wielki książę litewski, a potem król Polski; za niego uchwalono Nihil novi (1505).",
-    "Zygmunt I Stary": "Najmłodszy syn Kazimierza, król Polski w latach 1506–1548; przyjął hołd pruski.",
-    "Władysław Jagiellończyk": "Najstarszy syn Kazimierza; król Czech, a później również Węgier.",
-    "Nihil novi": "Konstytucja z 1505 roku: nowe prawa tylko za zgodą senatu i posłów na sejmie.",
-    "hołd pruski": "Uroczystość z 1525 roku w Krakowie, w której Albrecht Hohenzollern został lennikiem Zygmunta Starego.",
-    "Prusy Książęce": "Świeckie księstwo powstałe z państwa zakonnego, ze stolicą w Królewcu, zależne od króla Polski.",
-    "lennik": "Ktoś, kto dostaje ziemię od władcy i w zamian musi być mu wierny i pomagać mu.",
-    "statuty piotrkowskie": "Przywileje dla szlachty z 1496 roku, uchwalone za Jana Olbrachta: ograniczały mieszczan i chłopów.",
-    "unia mielnicka": "Umowa z 1501 roku, zawarta przy wyborze Aleksandra, o połączeniu Polski i Litwy w jedno państwo; nie weszła w życie."
+    "Kazimierz IV Jagiellończyk": "Wygrał z Krzyżakami wojnę trzynastoletnią; II pokój toruński (1466) oddał Polsce Pomorze Gdańskie, ziemię chełmińską i Warmię.",
+    "Władysław II Jagiellończyk": "Najstarszy syn Kazimierza; został królem Czech, a potem Węgier — w Polsce nie rządził.",
+    "Jan I Olbracht": "Za jego rządów uchwalono statuty piotrkowskie (1496), a jego wyprawa na Mołdawię (1497) skończyła się klęską.",
+    "Aleksander Jagiellończyk": "Wielki książę litewski, od 1501 król Polski; przy jego wyborze zawarto unię mielnicką, a w 1505 uchwalono Nihil novi.",
+    "Zygmunt I Stary": "Król w latach 1506–1548; przyjął hołd pruski (1525), przyłączył Mazowsze, z Boną Sforzą sprowadził renesans na Wawel."
   },
   "teksty": [
     {
@@ -160,162 +154,78 @@
   "bloki": [
     {
       "id": "pojecia",
-      "tytul": "Pojęcia z lekcji",
-      "polecenie": "Które pojęcie pasuje do opisu?",
-      "ile": 8,
+      "tytul": "Który król?",
+      "polecenie": "Który król to zrobił?",
+      "ile": 5,
       "zadania": [
         {
           "kind": "wybor",
-          "e": "Król Polski w drugiej połowie XV wieku, syn Władysława Jagiełły; jego synowie zasiedli na tronach Polski, Czech i Węgier.",
-          "a": "Kazimierz Jagiellończyk",
+          "e": "Wygrał z Krzyżakami wojnę trzynastoletnią; II pokój toruński (1466) oddał Polsce Pomorze Gdańskie, ziemię chełmińską i Warmię.",
+          "a": "Kazimierz IV Jagiellończyk",
           "choices": [
-            "Kazimierz Jagiellończyk",
-            "statuty piotrkowskie",
-            "Władysław Jagiellończyk"
+            "Kazimierz IV Jagiellończyk",
+            "Jan I Olbracht",
+            "Aleksander Jagiellończyk"
           ],
           "exp": [
-            "statuty piotrkowskie to coś innego: Przywileje dla szlachty z 1496 roku, uchwalone za Jana Olbrachta: ograniczały mieszczan i chłopów.",
-            "Władysław Jagiellończyk to coś innego: Najstarszy syn Kazimierza; król Czech, a później również Węgier."
+            "Jan I Olbracht to coś innego: Za jego rządów uchwalono statuty piotrkowskie (1496), a jego wyprawa na Mołdawię (1497) skończyła się klęską.",
+            "Aleksander Jagiellończyk to coś innego: Wielki książę litewski, od 1501 król Polski; przy jego wyborze zawarto unię mielnicką, a w 1505 uchwalono Nihil novi."
           ]
         },
         {
           "kind": "wybor",
-          "e": "Syn Kazimierza Jagiellończyka, król Polski po ojcu; za jego rządów w 1493 roku zebrał się sejm walny.",
-          "a": "Jan Olbracht",
+          "e": "Najstarszy syn Kazimierza; został królem Czech, a potem Węgier — w Polsce nie rządził.",
+          "a": "Władysław II Jagiellończyk",
           "choices": [
-            "Jan Olbracht",
-            "Zygmunt I Stary",
-            "Władysław Jagiellończyk"
+            "Władysław II Jagiellończyk",
+            "Jan I Olbracht",
+            "Zygmunt I Stary"
           ],
           "exp": [
-            "Zygmunt I Stary to coś innego: Najmłodszy syn Kazimierza, król Polski w latach 1506–1548; przyjął hołd pruski.",
-            "Władysław Jagiellończyk to coś innego: Najstarszy syn Kazimierza; król Czech, a później również Węgier."
+            "Jan I Olbracht to coś innego: Za jego rządów uchwalono statuty piotrkowskie (1496), a jego wyprawa na Mołdawię (1497) skończyła się klęską.",
+            "Zygmunt I Stary to coś innego: Król w latach 1506–1548; przyjął hołd pruski (1525), przyłączył Mazowsze, z Boną Sforzą sprowadził renesans na Wawel."
           ]
         },
         {
           "kind": "wybor",
-          "e": "Syn Kazimierza, wielki książę litewski, a potem król Polski; za niego uchwalono Nihil novi (1505).",
+          "e": "Za jego rządów uchwalono statuty piotrkowskie (1496), a jego wyprawa na Mołdawię (1497) skończyła się klęską.",
+          "a": "Jan I Olbracht",
+          "choices": [
+            "Jan I Olbracht",
+            "Władysław II Jagiellończyk",
+            "Zygmunt I Stary"
+          ],
+          "exp": [
+            "Władysław II Jagiellończyk to coś innego: Najstarszy syn Kazimierza; został królem Czech, a potem Węgier — w Polsce nie rządził.",
+            "Zygmunt I Stary to coś innego: Król w latach 1506–1548; przyjął hołd pruski (1525), przyłączył Mazowsze, z Boną Sforzą sprowadził renesans na Wawel."
+          ]
+        },
+        {
+          "kind": "wybor",
+          "e": "Wielki książę litewski, od 1501 król Polski; przy jego wyborze zawarto unię mielnicką, a w 1505 uchwalono Nihil novi.",
           "a": "Aleksander Jagiellończyk",
           "choices": [
             "Aleksander Jagiellończyk",
-            "hołd pruski",
-            "Władysław Jagiellończyk"
+            "Jan I Olbracht",
+            "Zygmunt I Stary"
           ],
           "exp": [
-            "hołd pruski to coś innego: Uroczystość z 1525 roku w Krakowie, w której Albrecht Hohenzollern został lennikiem Zygmunta Starego.",
-            "Władysław Jagiellończyk to coś innego: Najstarszy syn Kazimierza; król Czech, a później również Węgier."
+            "Jan I Olbracht to coś innego: Za jego rządów uchwalono statuty piotrkowskie (1496), a jego wyprawa na Mołdawię (1497) skończyła się klęską.",
+            "Zygmunt I Stary to coś innego: Król w latach 1506–1548; przyjął hołd pruski (1525), przyłączył Mazowsze, z Boną Sforzą sprowadził renesans na Wawel."
           ]
         },
         {
           "kind": "wybor",
-          "e": "Najmłodszy syn Kazimierza, król Polski w latach 1506–1548; przyjął hołd pruski.",
+          "e": "Król w latach 1506–1548; przyjął hołd pruski (1525), przyłączył Mazowsze, z Boną Sforzą sprowadził renesans na Wawel.",
           "a": "Zygmunt I Stary",
           "choices": [
             "Zygmunt I Stary",
-            "Jan Olbracht",
-            "unia mielnicka"
-          ],
-          "exp": [
-            "Jan Olbracht to coś innego: Syn Kazimierza Jagiellończyka, król Polski po ojcu; za jego rządów w 1493 roku zebrał się sejm walny.",
-            "unia mielnicka to coś innego: Umowa z 1501 roku, zawarta przy wyborze Aleksandra, o połączeniu Polski i Litwy w jedno państwo; nie weszła w życie."
-          ]
-        },
-        {
-          "kind": "wybor",
-          "e": "Najstarszy syn Kazimierza; król Czech, a później również Węgier.",
-          "a": "Władysław Jagiellończyk",
-          "choices": [
-            "Władysław Jagiellończyk",
-            "Prusy Książęce",
+            "Jan I Olbracht",
             "Aleksander Jagiellończyk"
           ],
           "exp": [
-            "Prusy Książęce to coś innego: Świeckie księstwo powstałe z państwa zakonnego, ze stolicą w Królewcu, zależne od króla Polski.",
-            "Aleksander Jagiellończyk to coś innego: Syn Kazimierza, wielki książę litewski, a potem król Polski; za niego uchwalono Nihil novi (1505)."
-          ]
-        },
-        {
-          "kind": "wybor",
-          "e": "Konstytucja z 1505 roku: nowe prawa tylko za zgodą senatu i posłów na sejmie.",
-          "a": "Nihil novi",
-          "choices": [
-            "Nihil novi",
-            "hołd pruski",
-            "Zygmunt I Stary"
-          ],
-          "exp": [
-            "hołd pruski to coś innego: Uroczystość z 1525 roku w Krakowie, w której Albrecht Hohenzollern został lennikiem Zygmunta Starego.",
-            "Zygmunt I Stary to coś innego: Najmłodszy syn Kazimierza, król Polski w latach 1506–1548; przyjął hołd pruski."
-          ]
-        },
-        {
-          "kind": "wybor",
-          "e": "Uroczystość z 1525 roku w Krakowie, w której Albrecht Hohenzollern został lennikiem Zygmunta Starego.",
-          "a": "hołd pruski",
-          "choices": [
-            "hołd pruski",
-            "Władysław Jagiellończyk",
-            "Aleksander Jagiellończyk"
-          ],
-          "exp": [
-            "Władysław Jagiellończyk to coś innego: Najstarszy syn Kazimierza; król Czech, a później również Węgier.",
-            "Aleksander Jagiellończyk to coś innego: Syn Kazimierza, wielki książę litewski, a potem król Polski; za niego uchwalono Nihil novi (1505)."
-          ]
-        },
-        {
-          "kind": "wybor",
-          "e": "Świeckie księstwo powstałe z państwa zakonnego, ze stolicą w Królewcu, zależne od króla Polski.",
-          "a": "Prusy Książęce",
-          "choices": [
-            "Prusy Książęce",
-            "Aleksander Jagiellończyk",
-            "Zygmunt I Stary"
-          ],
-          "exp": [
-            "Aleksander Jagiellończyk to coś innego: Syn Kazimierza, wielki książę litewski, a potem król Polski; za niego uchwalono Nihil novi (1505).",
-            "Zygmunt I Stary to coś innego: Najmłodszy syn Kazimierza, król Polski w latach 1506–1548; przyjął hołd pruski."
-          ]
-        },
-        {
-          "kind": "wybor",
-          "e": "Ktoś, kto dostaje ziemię od władcy i w zamian musi być mu wierny i pomagać mu.",
-          "a": "lennik",
-          "choices": [
-            "lennik",
-            "Jan Olbracht",
-            "statuty piotrkowskie"
-          ],
-          "exp": [
-            "Jan Olbracht to coś innego: Syn Kazimierza Jagiellończyka, król Polski po ojcu; za jego rządów w 1493 roku zebrał się sejm walny.",
-            "statuty piotrkowskie to coś innego: Przywileje dla szlachty z 1496 roku, uchwalone za Jana Olbrachta: ograniczały mieszczan i chłopów."
-          ]
-        },
-        {
-          "kind": "wybor",
-          "e": "Przywileje dla szlachty z 1496 roku, uchwalone za Jana Olbrachta: ograniczały mieszczan i chłopów.",
-          "a": "statuty piotrkowskie",
-          "choices": [
-            "statuty piotrkowskie",
-            "Aleksander Jagiellończyk",
-            "Nihil novi"
-          ],
-          "exp": [
-            "Aleksander Jagiellończyk to coś innego: Syn Kazimierza, wielki książę litewski, a potem król Polski; za niego uchwalono Nihil novi (1505).",
-            "Nihil novi to coś innego: Konstytucja z 1505 roku: nowe prawa tylko za zgodą senatu i posłów na sejmie."
-          ]
-        },
-        {
-          "kind": "wybor",
-          "e": "Umowa z 1501 roku, zawarta przy wyborze Aleksandra, o połączeniu Polski i Litwy w jedno państwo; nie weszła w życie.",
-          "a": "unia mielnicka",
-          "choices": [
-            "unia mielnicka",
-            "hołd pruski",
-            "Zygmunt I Stary"
-          ],
-          "exp": [
-            "hołd pruski to coś innego: Uroczystość z 1525 roku w Krakowie, w której Albrecht Hohenzollern został lennikiem Zygmunta Starego.",
-            "Zygmunt I Stary to coś innego: Najmłodszy syn Kazimierza, król Polski w latach 1506–1548; przyjął hołd pruski."
+            "Jan I Olbracht to coś innego: Za jego rządów uchwalono statuty piotrkowskie (1496), a jego wyprawa na Mołdawię (1497) skończyła się klęską.",
+            "Aleksander Jagiellończyk to coś innego: Wielki książę litewski, od 1501 król Polski; przy jego wyborze zawarto unię mielnicką, a w 1505 uchwalono Nihil novi."
           ]
         }
       ]
@@ -327,93 +237,188 @@
       "zadania": [
         {
           "kind": "wybor",
-          "e": "Który syn Kazimierza Jagiellończyka został królem Czech i Węgier?",
-          "a": "Władysław",
+          "e": "Za którego króla uchwalono statuty piotrkowskie (1496)?",
+          "a": "Jan I Olbracht",
           "choices": [
-            "Władysław",
-            "Aleksander",
-            "Jan Olbracht"
+            "Jan I Olbracht",
+            "Aleksander Jagiellończyk",
+            "Zygmunt I Stary",
+            "Kazimierz IV Jagiellończyk"
           ],
           "exp": [
-            "Władysław rządził Czechami, a potem także Węgrami.",
-            "Częsty błąd: Pomylenie z Aleksandrem, który rządził Litwą."
+            "Statuty piotrkowskie to Jan Olbracht — szlachta dostała je przed wyprawą na Mołdawię.",
+            "Częsty błąd: Pomylenie z Aleksandrem (Nihil novi)."
           ],
-          "zrodlo": "kartka / s. 53–55"
+          "zrodlo": "podręcznik s. 42–55, kartka"
         },
         {
           "kind": "wybor",
-          "e": "Który król panował po Kazimierzu Jagiellończyku jako pierwszy z jego synów w Polsce?",
-          "a": "Jan Olbracht",
+          "e": "Który król wygrał z Krzyżakami wojnę trzynastoletnią?",
+          "a": "Kazimierz IV Jagiellończyk",
           "choices": [
-            "Jan Olbracht",
-            "Zygmunt Stary",
-            "Aleksander"
+            "Kazimierz IV Jagiellończyk",
+            "Zygmunt I Stary",
+            "Jan I Olbracht",
+            "Władysław II Jagiellończyk"
           ],
           "exp": [
-            "Kolejność w Polsce: Jan Olbracht, Aleksander, Zygmunt Stary.",
-            "Częsty błąd: Zygmunt — bo był najdłużej."
+            "Kazimierz Jagiellończyk; wojna trwała 1454–1466 i skończyła się II pokojem toruńskim.",
+            "Częsty błąd: Pomylenie z Zygmuntem Starym, który przyjął hołd pruski."
           ],
-          "zrodlo": "kartka / s. 53–55"
+          "zrodlo": "podręcznik s. 42–55, kartka"
         },
         {
           "kind": "wybor",
-          "e": "Za którego króla uchwalono statuty piotrkowskie?",
-          "a": "Jana Olbrachta",
-          "choices": [
-            "Jana Olbrachta",
-            "Aleksandra",
-            "Zygmunta Starego"
-          ],
-          "exp": [
-            "Statuty piotrkowskie uchwalono w 1496 roku za Jana Olbrachta.",
-            "Częsty błąd: Aleksander — bo za niego uchwalono Nihil novi."
-          ],
-          "zrodlo": "kartka / s. 53–55"
-        },
-        {
-          "kind": "wybor",
-          "e": "Kto przyjął hołd pruski w 1525 roku?",
+          "e": "Któremu królowi Albrecht Hohenzollern złożył hołd pruski w 1525 roku?",
           "a": "Zygmunt I Stary",
           "choices": [
             "Zygmunt I Stary",
-            "Aleksander",
-            "Kazimierz Jagiellończyk"
+            "Kazimierz IV Jagiellończyk",
+            "Aleksander Jagiellończyk",
+            "Jan I Olbracht"
           ],
           "exp": [
-            "Hołd złożono Zygmuntowi Staremu na rynku w Krakowie.",
-            "Częsty błąd: Kazimierz Jagiellończyk — bo walczył z Krzyżakami."
+            "Zygmuntowi I Staremu, na rynku w Krakowie."
           ],
-          "zrodlo": "kartka / s. 53–55"
+          "zrodlo": "podręcznik s. 42–55, kartka"
         },
         {
           "kind": "wybor",
-          "e": "Gdzie złożono hołd pruski?",
-          "a": "Na rynku w Krakowie",
+          "e": "Który król był królem Czech i Węgier?",
+          "a": "Władysław II Jagiellończyk",
           "choices": [
-            "Na rynku w Krakowie",
-            "W Malborku",
-            "W Gdańsku"
+            "Władysław II Jagiellończyk",
+            "Aleksander Jagiellończyk",
+            "Jan I Olbracht",
+            "Zygmunt I Stary"
           ],
           "exp": [
-            "Uroczystość odbyła się na krakowskim rynku.",
-            "Częsty błąd: Malbork — bo kojarzy się z Krzyżakami."
+            "Władysław, najstarszy syn Kazimierza; w Polsce nie rządził.",
+            "Częsty błąd: Pomylenie z Aleksandrem, który był wielkim księciem litewskim."
           ],
-          "zrodlo": "kartka / s. 53–55"
+          "zrodlo": "podręcznik s. 42–55, kartka"
         },
         {
           "kind": "wybor",
-          "e": "Jak nazwano dawne państwo zakonne po 1525 roku?",
-          "a": "Prusy Książęce",
+          "e": "Przy wyborze którego króla zawarto unię mielnicką (1501)?",
+          "a": "Aleksander Jagiellończyk",
           "choices": [
-            "Prusy Książęce",
-            "Prusy Królewskie",
-            "Pomorze Gdańskie"
+            "Aleksander Jagiellończyk",
+            "Jan I Olbracht",
+            "Zygmunt I Stary",
+            "Władysław II Jagiellończyk"
           ],
           "exp": [
-            "Prusy Książęce ze stolicą w Królewcu.",
-            "Częsty błąd: Prusy Królewskie to ziemie należące do Polski po 1466 roku."
+            "Aleksandra Jagiellończyka — ale po koronacji jej nie zatwierdził."
           ],
-          "zrodlo": "kartka / s. 53–55"
+          "zrodlo": "podręcznik s. 42–55, kartka"
+        },
+        {
+          "kind": "wybor",
+          "e": "Za którego króla sejm uchwalił konstytucję Nihil novi (1505)?",
+          "a": "Aleksander Jagiellończyk",
+          "choices": [
+            "Aleksander Jagiellończyk",
+            "Jan I Olbracht",
+            "Zygmunt I Stary",
+            "Kazimierz IV Jagiellończyk"
+          ],
+          "exp": [
+            "Za Aleksandra Jagiellończyka: bez zgody senatu i posłów król nie wprowadza nowych praw.",
+            "Częsty błąd: Pomylenie z Olbrachtem (statuty piotrkowskie)."
+          ],
+          "zrodlo": "podręcznik s. 42–55, kartka"
+        },
+        {
+          "kind": "wybor",
+          "e": "Który król przegrał wyprawę na Mołdawię (1497)?",
+          "a": "Jan I Olbracht",
+          "choices": [
+            "Jan I Olbracht",
+            "Aleksander Jagiellończyk",
+            "Kazimierz IV Jagiellończyk",
+            "Zygmunt I Stary"
+          ],
+          "exp": [
+            "Jan Olbracht — „za króla Olbrachta wyginęła szlachta”."
+          ],
+          "zrodlo": "podręcznik s. 42–55, kartka"
+        },
+        {
+          "kind": "wybor",
+          "e": "Który król przyłączył do Polski Mazowsze?",
+          "a": "Zygmunt I Stary",
+          "choices": [
+            "Zygmunt I Stary",
+            "Kazimierz IV Jagiellończyk",
+            "Jan I Olbracht",
+            "Aleksander Jagiellończyk"
+          ],
+          "exp": [
+            "Zygmunt I Stary, dzięki dyplomacji."
+          ],
+          "zrodlo": "podręcznik s. 42–55, kartka"
+        },
+        {
+          "kind": "wybor",
+          "e": "Za którego króla Polska odzyskała Pomorze Gdańskie (II pokój toruński, 1466)?",
+          "a": "Kazimierz IV Jagiellończyk",
+          "choices": [
+            "Kazimierz IV Jagiellończyk",
+            "Zygmunt I Stary",
+            "Jan I Olbracht",
+            "Aleksander Jagiellończyk"
+          ],
+          "exp": [
+            "Za Kazimierza Jagiellończyka.",
+            "Częsty błąd: Pomylenie z Zygmuntem Starym — on przyjął hołd pruski, a Pomorze wróciło wcześniej."
+          ],
+          "zrodlo": "podręcznik s. 42–55, kartka"
+        },
+        {
+          "kind": "wybor",
+          "e": "Którego króla żoną była Bona Sforza?",
+          "a": "Zygmunt I Stary",
+          "choices": [
+            "Zygmunt I Stary",
+            "Aleksander Jagiellończyk",
+            "Jan I Olbracht",
+            "Kazimierz IV Jagiellończyk"
+          ],
+          "exp": [
+            "Zygmunta I Starego; razem sprowadzili renesans, przebudowano Wawel."
+          ],
+          "zrodlo": "podręcznik s. 42–55, kartka"
+        },
+        {
+          "kind": "wybor",
+          "e": "Który król był wcześniej wielkim księciem litewskim?",
+          "a": "Aleksander Jagiellończyk",
+          "choices": [
+            "Aleksander Jagiellończyk",
+            "Władysław II Jagiellończyk",
+            "Jan I Olbracht",
+            "Zygmunt I Stary"
+          ],
+          "exp": [
+            "Aleksander Jagiellończyk — w 1501 został też królem Polski."
+          ],
+          "zrodlo": "podręcznik s. 42–55, kartka"
+        },
+        {
+          "kind": "wybor",
+          "e": "Za którego króla wojsko polsko-litewskie wygrało pod Orszą (1514)?",
+          "a": "Zygmunt I Stary",
+          "choices": [
+            "Zygmunt I Stary",
+            "Aleksander Jagiellończyk",
+            "Kazimierz IV Jagiellończyk",
+            "Jan I Olbracht"
+          ],
+          "exp": [
+            "Za Zygmunta I Starego, w wojnie z Moskwą."
+          ],
+          "zrodlo": "podręcznik s. 42–55, kartka"
         }
       ]
     },
@@ -424,39 +429,75 @@
       "zadania": [
         {
           "kind": "pf",
-          "e": "Wszyscy synowie Kazimierza Jagiellończyka zostali królami Polski.",
+          "e": "Statuty piotrkowskie uchwalono za Aleksandra Jagiellończyka.",
           "a": false,
           "exp": [
-            "Polską rządziło trzech: Jan Olbracht, Aleksander i Zygmunt Stary."
+            "Nie — za Jana Olbrachta (1496). Za Aleksandra uchwalono Nihil novi."
           ],
-          "zrodlo": "kartka / s. 53–57"
+          "zrodlo": "podręcznik s. 42–55, kartka"
         },
         {
           "kind": "pf",
-          "e": "Władysław, syn Kazimierza, był królem Czech i Węgier.",
+          "e": "Hołd pruski przyjął Zygmunt I Stary.",
           "a": true,
           "exp": [
-            "Tak, nie panował w Polsce."
+            "Tak — w 1525 roku w Krakowie."
           ],
-          "zrodlo": "kartka / s. 53–57"
+          "zrodlo": "podręcznik s. 42–55, kartka"
         },
         {
           "kind": "pf",
-          "e": "Zygmunt I Stary objął władzę w 1506 roku.",
-          "a": true,
+          "e": "Władysław II Jagiellończyk był królem Polski.",
+          "a": false,
           "exp": [
-            "Rządził do 1548 roku."
+            "Nie — był królem Czech i Węgier."
           ],
-          "zrodlo": "kartka / s. 53–57"
+          "zrodlo": "podręcznik s. 42–55, kartka"
         },
         {
           "kind": "pf",
-          "e": "Albrecht Hohenzollern po hołdzie pruskim stał się wasalem króla Polski.",
+          "e": "Kazimierz Jagiellończyk wygrał wojnę trzynastoletnią z Krzyżakami.",
           "a": true,
           "exp": [
-            "Został księciem Prus Książęcych i lennikiem króla."
+            "Tak — II pokój toruński w 1466 roku."
           ],
-          "zrodlo": "kartka / s. 53–57"
+          "zrodlo": "podręcznik s. 42–55, kartka"
+        },
+        {
+          "kind": "pf",
+          "e": "Unię mielnicką zawarto przy wyborze Zygmunta Starego.",
+          "a": false,
+          "exp": [
+            "Nie — przy wyborze Aleksandra Jagiellończyka (1501)."
+          ],
+          "zrodlo": "podręcznik s. 42–55, kartka"
+        },
+        {
+          "kind": "pf",
+          "e": "Jan Olbracht przegrał wyprawę na Mołdawię.",
+          "a": true,
+          "exp": [
+            "Tak — w 1497 roku."
+          ],
+          "zrodlo": "podręcznik s. 42–55, kartka"
+        },
+        {
+          "kind": "pf",
+          "e": "Nihil novi uchwalono za Jana Olbrachta.",
+          "a": false,
+          "exp": [
+            "Nie — za Aleksandra Jagiellończyka (1505)."
+          ],
+          "zrodlo": "podręcznik s. 42–55, kartka"
+        },
+        {
+          "kind": "pf",
+          "e": "Zygmunt Stary przyłączył do Polski Mazowsze.",
+          "a": true,
+          "exp": [
+            "Tak — dzięki dyplomacji."
+          ],
+          "zrodlo": "podręcznik s. 42–55, kartka"
         }
       ]
     },
@@ -467,73 +508,61 @@
       "zadania": [
         {
           "kind": "wpisz",
-          "e": "Ojciec Jana Olbrachta, Aleksandra i Zygmunta to Kazimierz ___.",
-          "a": "Jagiellończyk",
-          "inne": [],
-          "exp": [
-            "Kazimierz Jagiellończyk, ojciec królów."
+          "e": "Statuty piotrkowskie uchwalono za króla Jana ___.",
+          "a": "Olbrachta",
+          "inne": [
+            "Olbracht"
           ],
-          "zrodlo": "kartka / s. 42–55"
+          "exp": [
+            "Jana Olbrachta (1496)."
+          ],
+          "zrodlo": "podręcznik s. 42–55, kartka"
         },
         {
           "kind": "wpisz",
-          "e": "Konstytucję Nihil novi uchwalono w roku ___.",
-          "a": "1505",
+          "e": "Hołd pruski w 1525 roku przyjął Zygmunt I ___.",
+          "a": "Stary",
           "inne": [],
           "exp": [
-            "Za króla Aleksandra."
+            "Zygmunt I Stary."
           ],
-          "zrodlo": "kartka / s. 42–55"
+          "zrodlo": "podręcznik s. 42–55, kartka"
         },
         {
           "kind": "wpisz",
-          "e": "Hołd pruski złożono w roku ___.",
-          "a": "1525",
-          "inne": [],
-          "exp": [
-            "W Krakowie, Zygmuntowi Staremu."
+          "e": "Unię mielnicką i Nihil novi łączymy z królem ___ Jagiellończykiem.",
+          "a": "Aleksandrem",
+          "inne": [
+            "Aleksander"
           ],
-          "zrodlo": "kartka / s. 42–55"
+          "exp": [
+            "Aleksander Jagiellończyk."
+          ],
+          "zrodlo": "podręcznik s. 42–55, kartka"
         },
         {
           "kind": "wpisz",
-          "e": "Hołd pruski złożył Albrecht ___.",
-          "a": "Hohenzollern",
+          "e": "Wojnę trzynastoletnią z Krzyżakami wygrał król ___ Jagiellończyk.",
+          "a": "Kazimierz",
           "inne": [],
           "exp": [
-            "Były wielki mistrz krzyżacki."
+            "Kazimierz Jagiellończyk."
           ],
-          "zrodlo": "kartka / s. 42–55"
+          "zrodlo": "podręcznik s. 42–55, kartka"
         },
         {
           "kind": "wpisz",
-          "e": "Drugą żoną Zygmunta Starego była Bona ___.",
-          "a": "Sforza",
-          "inne": [],
-          "exp": [
-            "Pochodziła z Włoch."
+          "e": "Królem Czech i Węgier był ___, najstarszy syn Kazimierza.",
+          "a": "Władysław",
+          "inne": [
+            "Władysław II",
+            "Władysław Jagiellończyk",
+            "Władysław II Jagiellończyk"
           ],
-          "zrodlo": "kartka / s. 42–55"
-        },
-        {
-          "kind": "wpisz",
-          "e": "Stolicą Prus Książęcych był ___.",
-          "a": "Królewiec",
-          "inne": [],
           "exp": [
-            "Dawne państwo zakonne stało się świeckim księstwem."
+            "Władysław II Jagiellończyk."
           ],
-          "zrodlo": "kartka / s. 42–55"
-        },
-        {
-          "kind": "wpisz",
-          "e": "Statuty piotrkowskie uchwalono w roku ___.",
-          "a": "1496",
-          "inne": [],
-          "exp": [
-            "Za króla Jana Olbrachta."
-          ],
-          "zrodlo": "s. 51"
+          "zrodlo": "podręcznik s. 42–55, kartka"
         }
       ]
     },
@@ -544,59 +573,38 @@
       "zadania": [
         {
           "kind": "otwarte",
-          "e": "Dlaczego Kazimierza Jagiellończyka nazywa się „ojcem królów”?",
-          "a": "Bo czterech jego synów zostało królami: Władysław w Czechach i na Węgrzech, a Jan Olbracht, Aleksander i Zygmunt w Polsce.",
-          "blad": "Liczenie także królewicza Kazimierza, który nigdy nie panował.",
-          "zrodlo": "kartka, s. 53"
+          "e": "Co zrobił Kazimierz IV Jagiellończyk?",
+          "a": "Wygrał z Krzyżakami wojnę trzynastoletnią; II pokój toruński (1466) przywrócił Polsce Pomorze Gdańskie i ziemię chełmińską oraz dał Warmię. Jego synowie zostali królami.",
+          "blad": "",
+          "zrodlo": "podręcznik s. 42–55, kartka"
         },
         {
           "kind": "otwarte",
-          "e": "Wymień synów Kazimierza Jagiellończyka, którzy rządzili Polską, w kolejności.",
-          "a": "Jan Olbracht, potem Aleksander, na końcu Zygmunt I Stary.",
-          "blad": "Wstawienie Władysława, który rządził Czechami i Węgrami, nie Polską.",
-          "zrodlo": "kartka"
+          "e": "Z czego znany jest Władysław II Jagiellończyk?",
+          "a": "Był królem Czech i Węgier; w Polsce nie rządził.",
+          "blad": "Pomylenie z Władysławem Jagiełłą (dziadkiem).",
+          "zrodlo": "podręcznik s. 42–55, kartka"
         },
         {
           "kind": "otwarte",
-          "e": "Czym zajmował się Władysław, najstarszy syn Kazimierza?",
-          "a": "Był królem Czech, a później także Węgier — nie panował w Polsce.",
-          "blad": "Pomylenie go z Władysławem Jagiełłą albo uznanie za króla Polski.",
-          "zrodlo": "kartka, s. 53"
+          "e": "Co wydarzyło się za Jana I Olbrachta?",
+          "a": "Statuty piotrkowskie (1496): mieszczanie nie mogą kupować ziemi, ze wsi do miasta odchodzi jeden chłop w roku. Przegrana wyprawa na Mołdawię (1497).",
+          "blad": "",
+          "zrodlo": "podręcznik s. 42–55, kartka"
         },
         {
           "kind": "otwarte",
-          "e": "Co wiąże się z rządami Jana Olbrachta?",
-          "a": "Statuty piotrkowskie z 1496 roku i nieudana wyprawa na Mołdawię.",
-          "blad": "Przypisanie mu hołdu pruskiego.",
-          "zrodlo": "kartka, s. 43"
+          "e": "Co wydarzyło się za Aleksandra Jagiellończyka?",
+          "a": "Unia mielnicka (1501) — nie zatwierdził jej; konstytucja Nihil novi (1505) — nowe prawa tylko za zgodą senatu i posłów.",
+          "blad": "",
+          "zrodlo": "podręcznik s. 42–55, kartka"
         },
         {
           "kind": "otwarte",
-          "e": "Co postanowiono w konstytucji Nihil novi i za którego króla?",
-          "a": "Że król nie wprowadzi nowych praw bez zgody senatu i posłów; uchwalono ją w 1505 roku za Aleksandra.",
-          "blad": "Przypisanie konstytucji Zygmuntowi Staremu.",
-          "zrodlo": "kartka, s. 42"
-        },
-        {
-          "kind": "otwarte",
-          "e": "Dlaczego doszło do hołdu pruskiego?",
-          "a": "Zakon przegrał ostatnią wojnę z Polską, a Albrecht Hohenzollern zamienił państwo zakonne w świeckie księstwo i poprosił króla o opiekę.",
-          "blad": "Mylenie hołdu pruskiego z bitwą pod Grunwaldem.",
-          "zrodlo": "s. 54–55"
-        },
-        {
-          "kind": "otwarte",
-          "e": "Jakie były skutki hołdu pruskiego?",
-          "a": "Zniknęło państwo zakonne, powstały Prusy Książęce, a ich książę został lennikiem króla Polski; Polska pozbyła się groźnego sąsiada.",
-          "blad": "Myślenie, że Prusy Książęce zostały częścią Polski.",
-          "zrodlo": "s. 55"
-        },
-        {
-          "kind": "otwarte",
-          "e": "Jaka unia wiąże się z Aleksandrem i dlaczego nie zadziałała?",
-          "a": "Unia mielnicka z 1501 roku — Aleksander po koronacji jej nie zatwierdził.",
-          "blad": "Pomylenie jej z unią lubelską.",
-          "zrodlo": "s. 66"
+          "e": "Co zrobił Zygmunt I Stary?",
+          "a": "Przyjął hołd pruski (1525), przyłączył Mazowsze, wygrał pod Orszą (1514), z Boną Sforzą sprowadził renesans: przebudowa Wawelu, kaplica Zygmuntowska.",
+          "blad": "",
+          "zrodlo": "podręcznik s. 42–55, kartka"
         }
       ]
     }

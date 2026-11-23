@@ -314,7 +314,7 @@ function importujProfil(profil, { bezNagran, naSucho }) {
     const terminy = Object.keys(L.definicje || {});
     const bloki = [];
     if (terminy.length >= 3) {
-      bloki.push({ id: 'pojecia', tytul: 'Pojęcia z lekcji', polecenie: 'Które pojęcie pasuje do opisu?', ile: Math.min(8, terminy.length),
+      bloki.push({ id: 'pojecia', tytul: L.tytul_pojec || 'Pojęcia z lekcji', polecenie: L.polecenie_pojec || 'Które pojęcie pasuje do opisu?', ile: Math.min(8, terminy.length),
         zadania: terminy.map((t) => {
           // bez opcji, które też byłyby dobre („elementy” przy „elementy ożywione”)
           const zawiera = (a, b) => ` ${normuj(a)} `.includes(` ${normuj(b)} `);
