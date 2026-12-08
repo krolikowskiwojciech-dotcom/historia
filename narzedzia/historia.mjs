@@ -334,7 +334,11 @@ function importujProfil(profil, { bezNagran, naSucho }) {
     // nagrania: wszystkie tylko w Cloudflare KV (prywatne) — pełne „do nauki z podręcznikiem” i ewentualne krótkie _www
     const nagrania = [];
     const zrodla = [
-      [path.join(dzialDir, 'audio/do-nauki-z-podrecznikiem', `${L.id}.mp3`), `nagrania/${id}.mp3`, 'Lekcja z podręcznikiem', 'Słuchaj i patrz do książki'],
+      // pełne nagranie: <id>.mp3 albo (od 2026-12-08, zasada Wojtka) „<nr lekcji>. Tytuł.mp3”
+      [(() => { const k = path.join(dzialDir, 'audio/do-nauki-z-podrecznikiem'); const a = path.join(k, `${L.id}.mp3`);
+        if (fs.existsSync(a) || !fs.existsSync(k)) return a;
+        const n = fs.readdirSync(k).find((x) => x.normalize('NFC').startsWith(`${L.lekcja_nr}. `) && x.endsWith('.mp3'));
+        return n ? path.join(k, n) : a; })(), `nagrania/${id}.mp3`, 'Lekcja z podręcznikiem', 'Słuchaj i patrz do książki'],
       [path.join(dzialDir, 'audio/na-strone', `${L.id}_www.mp3`), `nagrania/${id}-krotkie.mp3`, 'Krótka powtórka', 'Najważniejsze z lekcji, bez książki'],
     ];
     for (const [zrodlo, cel, tytulN, opis] of zrodla) {
